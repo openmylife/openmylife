@@ -27,6 +27,7 @@
 |---|---|---|
 | [ideas](./ideas) | 灵感备忘录（随手记） | 起步 |
 | [notes](./notes) | 思考与阅读笔记（按领域分目录，含 `insights/` 洞察集） | 起步 |
+| [agents](./agents) | AI Agent 使用产物（角色 / 工作流 / 趣味提示词 / skill 插件） | 起步 |
 | [critiques](./critiques) | 产品报告 / 评测 / 建议 | 起步 |
 | [career](./career) | 职业与方法论 | 起步 |
 | [products](./products) | 做过的产品（build in public） | 计划 |
@@ -47,6 +48,8 @@
 ## 边界
 
 分享的是**想法与作品**，不是生活。三类内容：`public`（直接公开）/ `link-only`（可见不宣传）/ `never`（永不入库，见 [.gitignore](./.gitignore)）。
+
+对外分享的内容**只用相对路径**，不写本机绝对路径、他人真实姓名 / 联系方式、密钥等敏感信息；提示词与 skill 放 [agents](./agents/README.md)，发布前按其中的「脱敏红线」检查。
 
 ## 找我
 

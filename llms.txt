@@ -9,13 +9,15 @@
 3. 把 `README.md` / `CONTEXT.md` / `llms.txt` 里的占位符（`[你的名字]`、`<你的名字>`、`（待补）`）替换为真实信息。
 4. 按约定命名（`notes/<domain>/YYYY-MM-DD-slug.md` 等）并补全 front-matter（`date` / `tags` / `visibility`）。
 5. 过隐私门：`public` / `link-only` / `never`；`never` 写入 `.gitignore`；`inbox/` 原始素材不入库，只提交 `inbox/README.md`。
-6. 提交 commit，并同步更新 `README.md` 的「从哪读起」。
-7. 把 `LICENSE` 与 `LICENSE-CONTENT` 里的署名换成主人本人（文字 CC BY 4.0 / 代码 MIT）。
+6. 对外内容只用相对路径；不写本机绝对路径、他人真实姓名 / 联系方式、密钥等敏感信息（详见 CONTEXT §5 与 `agents/README.md` 的脱敏红线）。
+7. 提交 commit，并同步更新 `README.md` 的「从哪读起」。
+8. 把 `LICENSE` 与 `LICENSE-CONTENT` 里的署名换成主人本人（文字 CC BY 4.0 / 代码 MIT）。
 
 ## 资源
 
 - [CONTEXT.md](./CONTEXT.md)：AI 上下文（必读）。
 - [README.md](./README.md)：人类入口。
+- [agents/README.md](./agents/README.md)：AI Agent 使用产物（角色 / 工作流 / 趣味提示词 / skill）的分类与脱敏红线。
 - [模板/上手教程](https://openmylife.xyz)：如何开始「开源自己」。
 - [模板仓 openmylife/openmylife](https://github.com/openmylife/openmylife)：模板来源与更新。
 - [收录仓 awesome-openlife](https://github.com/openmylife/awesome-openlife)：加入收录榜。
